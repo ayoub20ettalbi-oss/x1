@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Réservation WhatsApp | ibis Casablanca Abdelmoumen</title>
+    <meta name="description" content="Réservez votre chambre à ibis Casablanca Abdelmoumen. Le formulaire envoie vos informations directement par WhatsApp.">
+    <link rel="icon" href="assets/favicon.png">
+    <link rel="apple-touch-icon" href="assets/favicon-180.png">
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+    <header class="site-header">
+      <nav class="nav" aria-label="Navigation principale">
+        <a class="brand" href="index.html">
+          <img src="assets/logo-ibis-abdelmoumen.svg" alt="ibis Casablanca Abdelmoumen">
+          <span>Hôtel Casablanca</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Accueil</a>
+          <a href="casablanca.html">Casablanca</a>
+          <a href="chambres.html">Chambres</a>
+          <a class="book-link active" href="reservation.html">Reservation</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="page-hero reveal">
+        <p class="eyebrow">Booking</p>
+          <h1 class="page-title">Réservation simple, message WhatsApp direct</h1>
+          <p>Remplissez les informations client. Au clic, le site prépare automatiquement un message complet pour l'équipe de réservation.</p>
+      </section>
+
+      <section class="section booking-layout">
+        <div class="booking-panel reveal">
+          <form class="booking-form" id="bookingForm">
+            <div class="field">
+              <label for="name">Nom complet</label>
+              <input id="name" name="name" type="text" autocomplete="name" required placeholder="Votre nom">
+            </div>
+            <div class="field">
+              <label for="phone">Telephone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+212 ...">
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="vous@email.com">
+            </div>
+            <div class="field">
+              <label for="arrival">Date d'arrivée</label>
+              <input id="arrival" name="arrival" type="date" required>
+            </div>
+            <div class="field">
+              <label for="nights">Nombre de nuits</label>
+              <input id="nights" name="nights" type="number" min="1" value="1" required>
+            </div>
+            <div class="field">
+              <label for="guests">Voyageurs</label>
+              <input id="guests" name="guests" type="number" min="1" max="3" value="1" required>
+            </div>
+            <div class="field full">
+              <label for="roomType">Type de chambre</label>
+              <select id="roomType" name="room" required>
+                <option value="simple">Chambre 1 personne - 423 DH</option>
+                <option value="double">Chambre 2 personnes - 500 DH</option>
+                <option value="triple">Chambre 3 personnes - 860 DH</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Heure d'arrivée, préférence, demande spéciale..."></textarea>
+            </div>
+            <div class="field full">
+              <button class="button" type="submit">Envoyer sur WhatsApp</button>
+              <p class="booking-note">Le numéro WhatsApp est configurable dans <strong>assets/site.js</strong>.</p>
+            </div>
+          </form>
+        </div>
+
+        <aside class="side-box reveal">
+          <p class="eyebrow">Assistance</p>
+          <h2>Une réservation claire et rapide</h2>
+          <p>Les informations sont regroupées en un seul message: nom, téléphone, email, date, durée, chambre, voyageurs et demande spéciale.</p>
+          <a class="button secondary" href="chambres.html">Comparer les chambres</a>
+        </aside>
+      </section>
+
+      <section class="section">
+        <div class="map-panel reveal">
+          <iframe title="Carte ibis Casablanca Abdelmoumen" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=ibis%20Casablanca%20Abdelmoumen&output=embed"></iframe>
+          <div class="map-text">
+            <h2>Merci pour votre visite</h2>
+            <p>Nous serons ravis de vous accueillir à Casablanca. Utilisez la carte pour situer l'hôtel et le formulaire pour envoyer votre demande directement par WhatsApp.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <img src="assets/logo-ibis-abdelmoumen.svg" alt="ibis Casablanca Abdelmoumen">
+        <span>Merci pour votre visite - Réservation WhatsApp</span>
+      </div>
+    </footer>
+    <script src="assets/site.js" defer></script>
+  </body>
+</html>
